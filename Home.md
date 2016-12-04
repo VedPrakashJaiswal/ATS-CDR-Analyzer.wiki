@@ -21,10 +21,11 @@ ATS Call Data Record analyzer can import and analyze CDR/Tower CDR Data from any
 * Suspected Number Management by Case wise.
 * Advance IMEI Analysis.
 * Extract Common Number from CDR Files.
+* Manage Users and Privileges.
 
 <a href="http://www.cdrdataanalysis.com/download/download.php?DownloadID=CDRDATAANALYSIS" class="btn btn-default btn-lg btn-animated">Download Now <i class="fa fa-cart-arrow-down"></i></a>
 
 <a href="http://www.cdrdataanalysis.com/buynow.php" class="btn btn-default btn-lg btn-animated">Order Now <i class="fa fa-shopping-cart" aria-hidden="true"></i></a>
 
-* Manage Users and Privileges.
+
 
